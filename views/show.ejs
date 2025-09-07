@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quotes</title>
+  </head>
+  <body>
+    <h1>Quotes</h1>
+    <ul>
+      <% allQuotes.forEach((q) => { %>
+      <li>
+        "<%= q.quote %> - <a href="/quotes/<%=q._id%>"><%= q.author %></a>
+      </li>
+      <% }) %>
+    </ul>
+
+    <a href="/">Home is the nicest word there is</a>
+  </body>
+</html>
